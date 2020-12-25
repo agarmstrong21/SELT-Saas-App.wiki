@@ -14,7 +14,7 @@ Our project will implement TDD using Cucumber, Capybara, and RSpec tests, to imp
 
 Our project will implement this idea for user interface. 
 
-![User Interface for Product](Selt%20UI%20Mock%20Up.jpg)
+![User Interface for Product](https://github.com/agarmstrong21/SELT-Saas-App/blob/master/Selt%20UI%20Mock%20Up.jpg)
 
 
 ## Prompt
