@@ -1,4 +1,4 @@
-** This is a copy of the original wiki from a different repository. This may look a little different from the original.**
+**** This is a copy of the original wiki from a different repository. This may look a little different from the original.****
 
 
 # Welcome to the Team6_SELT2020 wikipage! 
