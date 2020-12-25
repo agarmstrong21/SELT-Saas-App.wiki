@@ -10,6 +10,8 @@
 ### Features We Completed
 * Create a card (Branch/ID #175530582)
 
+![Lo-Fi Create a Card](images/LoFiDiag_175530582.jpg)
+
 <img src="images/LoFiDiag_175530582.jpg" alt="Lo-Fi Create a Card" width="300"/>
 
 * Create a sink (Branch/ID #175530796)
