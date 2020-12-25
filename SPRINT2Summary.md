@@ -17,17 +17,17 @@ This was the intended list to complete by the end of our sprint. With the end of
 ### Features We Completed
 * Identify/Add Pile Types (Branch/ID #175678007)
 
-<img src="https://github.com/UIOWAjohnsonhj/Team6_SELT2020/blob/master/images/LoFiDiag_175678007.jpg" alt="Lo-Fi Add Pile Types" width="300"/>
+<img src="https://github.com/agarmstrong21/SELT-Saas-App/blob/master/images/LoFiDiag_175678007.jpg" alt="Lo-Fi Add Pile Types" width="300"/>
 
 * Create a Hand (Branch/ID #175530728)
 
-<img src="https://github.com/UIOWAjohnsonhj/Team6_SELT2020/blob/master/images/LoFiDiag_175530728.jpg" alt="Lo-Fi Create Hand Pile" width="300"/>
+<img src="https://github.com/agarmstrong21/SELT-Saas-App/blob/master/images/LoFiDiag_175530728.jpg" alt="Lo-Fi Create Hand Pile" width="300"/>
 
 * Base Front End Visualization (Branch/ID #175677949)
 
-<img src="https://github.com/UIOWAjohnsonhj/Team6_SELT2020/blob/master/images/LoFiDiag_175677949_1.jpg" alt="Lo-Fi Basic Front End Visuals Continued" width="300"/>
+<img src="https://github.com/agarmstrong21/SELT-Saas-App/blob/master/images/LoFiDiag_175677949_1.jpg" alt="Lo-Fi Basic Front End Visuals Continued" width="300"/>
 
-<img src="https://github.com/UIOWAjohnsonhj/Team6_SELT2020/blob/master/images/LoFiDiag_175677949_0.jpg" alt="Lo-Fi Basic Front End Visuals" width="300"/>
+<img src="https://github.com/agarmstrong21/SELT-Saas-App/blob/master/images/LoFiDiag_175677949_0.jpg" alt="Lo-Fi Basic Front End Visuals" width="300"/>
 
 * Move Single Card Between Piles (Branch/ID #175677915)
 
