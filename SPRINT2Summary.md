@@ -31,7 +31,7 @@ This was the intended list to complete by the end of our sprint. With the end of
 
 * Move Single Card Between Piles (Branch/ID #175677915)
 
-<img src="https://github.com/agarmstrong21/SELT-Saas-App/master/images/LoFiDiag_175677915.jpg" alt="Lo-Fi Move Card Between Piles" width="300"/>
+<img src="https://github.com/agarmstrong21/SELT-Saas-App/blob/master/images/LoFiDiag_175677915.jpg" alt="Lo-Fi Move Card Between Piles" width="300"/>
 
 
 
