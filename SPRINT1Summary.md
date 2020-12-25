@@ -10,21 +10,19 @@
 ### Features We Completed
 * Create a card (Branch/ID #175530582)
 
-![Lo-Fi Create a Card](images/LoFiDiag_175530582.jpg)
-
-<img src="images/LoFiDiag_175530582.jpg" alt="Lo-Fi Create a Card" width="300"/>
+<img src="https://github.com/agarmstrong21/SELT-Saas-App/blob/master/images/LoFiDiag_175530582.jpg" alt="Lo-Fi Create a Card" width="300"/>
 
 * Create a sink (Branch/ID #175530796)
 
-<img src="images/LoFiDiag_175530796.jpg" alt="Lo-Fi Create a Sink" width="300"/>
+<img src="https://github.com/agarmstrong21/SELT-Saas-App/blob/master/images/LoFiDiag_175530796.jpg" alt="Lo-Fi Create a Sink" width="300"/>
 
 * Create deck (Branch/ID #175530633)
 
-<img src="images/LoFiDiag_175530633.jpg" alt="Lo-Fi Create a Deck" width="300"/>
+<img src="https://github.com/agarmstrong21/SELT-Saas-App/blob/master/images/LoFiDiag_175530633.jpg" alt="Lo-Fi Create a Deck" width="300"/>
 
 * Create basic front end to showcase work (Branch/ID #175644560)
 
-<img src="images/LoFiDiag_175644560.jpg" alt="Lo-Fi Initial Deployment" width="300"/>
+<img src="https://github.com/agarmstrong21/SELT-Saas-App/blob/master/images/LoFiDiag_175644560.jpg" alt="Lo-Fi Initial Deployment" width="300"/>
 
 
 ### Issues Encountered and Actions Taken to Mitigate
