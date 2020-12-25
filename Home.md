@@ -7,7 +7,7 @@ Below is all the documented reports and meetings that have been conducted throug
 Also here is our [summary](ProjectSummary) of our project. 
 
 ### Meeting Minutes
-All Meeting Minutes will be found within the secondary wiki page, [MeetingMinutes](https://github.com/UIOWAjohnsonhj/Team6_SELT2020/wiki/MeetingMinutes) 
+All Meeting Minutes will be found within the secondary wiki page, [MeetingMinutes](MeetingMinutes) 
 
 ### Share Point Drive
 This is our drive that we put all of our meeting notes and documents 
@@ -19,6 +19,6 @@ All User Stories will be listed here on [Pivotal Tracker](https://www.pivotaltra
 ### Sprint Summaries
 [SPRINT1Summary](SPRINT1Summary)
 
-[SPRINT2Summary](https://github.com/UIOWAjohnsonhj/Team6_SELT2020/wiki/SPRINT2Summary)
+[SPRINT2Summary](SPRINT2Summary)
 
-[SPRINT3Summary](https://github.com/UIOWAjohnsonhj/Team6_SELT2020/wiki/SPRINT3Summary)
+[SPRINT3Summary](SPRINT3Summary)
