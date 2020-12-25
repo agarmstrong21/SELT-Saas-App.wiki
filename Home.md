@@ -4,7 +4,7 @@
 # Welcome to the Team6_SELT2020 wikipage! 
 Below is all the documented reports and meetings that have been conducted throughout our 8 weeks. 
 
-Also here is our [summary](https://github.com/UIOWAjohnsonhj/Team6_SELT2020/wiki/ProjectSummary) of our project. 
+Also here is our [summary](ProjectSummary) of our project. 
 
 ### Meeting Minutes
 All Meeting Minutes will be found within the secondary wiki page, [MeetingMinutes](https://github.com/UIOWAjohnsonhj/Team6_SELT2020/wiki/MeetingMinutes) 
@@ -17,7 +17,7 @@ This is our drive that we put all of our meeting notes and documents
 All User Stories will be listed here on [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2474452) 
 
 ### Sprint Summaries
-[SPRINT1Summary](https://github.com/UIOWAjohnsonhj/Team6_SELT2020/wiki/SPRINT1Summary)
+[SPRINT1Summary](SPRINT1Summary)
 
 [SPRINT2Summary](https://github.com/UIOWAjohnsonhj/Team6_SELT2020/wiki/SPRINT2Summary)
 
