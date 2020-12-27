@@ -9,4 +9,4 @@ This meeting was a scrum meeting.
 
 ### Discussion
 Everyone's plan of attack:
-![11-16 Scrum](https://github.com/agarmstrong21/SELT-Sass-App/blob/master/Scrum_Images/11-16.PNG)
+![11-16 Scrum](https://github.com/agarmstrong21/SELT-Saas-App/blob/master/Scrum_Images/11-16.PNG)
